@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "featured": {
@@ -7,46 +16,46 @@
           "type": "project",
           "settings": {
             "title": "Cucuyo Home",
-            "category": "Shopify",
             "meta": "Shopify · Tema OS 2.0 a medida",
+            "category": "Shopify",
             "tags": "Shopify, Liquid, Tema custom",
-            "asset_slug": "cucuyo",
-            "url": "cucuyohome.com"
+            "url": "cucuyohome.com",
+            "asset_slug": "cucuyo"
           }
         },
         "feat_2": {
           "type": "project",
           "settings": {
             "title": "Daily Melt",
-            "category": "Shopify",
             "meta": "Shopify · Ecommerce y conversión",
+            "category": "Shopify",
             "tags": "Shopify, Ecommerce, CRO",
+            "url": "dailymelt.co",
             "asset_slug": "dailymelt",
-            "image": "shopify://shop_images/daily_melt.png",
-            "url": "dailymelt.co"
+            "image": "shopify://shop_images/daily_melt.png"
           }
         },
         "feat_3": {
           "type": "project",
           "settings": {
             "title": "NEO4IC",
-            "category": "Shopify",
             "meta": "Shopify · Rediseño y CRO",
+            "category": "Shopify",
             "tags": "Shopify, CRO, Rediseño",
-            "asset_slug": "neo4ic",
-            "url": "neo4ic.com"
+            "url": "neo4ic.com",
+            "asset_slug": "neo4ic"
           }
         },
         "feat_4": {
           "type": "project",
           "settings": {
             "title": "Dr. Schär México",
-            "category": "Shopify",
             "meta": "Shopify · Migración y desarrollo",
+            "category": "Shopify",
             "tags": "Shopify, Migración, Ecommerce",
+            "url": "drschaer.com",
             "asset_slug": "schar",
-            "image": "shopify://shop_images/schar.png",
-            "url": "drschaer.com"
+            "image": "shopify://shop_images/schar.png"
           }
         }
       },
@@ -66,8 +75,8 @@
         "enable_stack_anim": true,
         "stack_scale": 94,
         "stack_scrub": 8,
-        "card_dim_opacity": 0,
         "hover_zoom": 103,
+        "card_dim_opacity": 0,
         "heading_tag": "h1",
         "subheading_tag": "h3",
         "body_tag": "p"
@@ -80,178 +89,178 @@
           "type": "project",
           "settings": {
             "title": "Vimly",
-            "category": "Mantenimiento",
             "meta": "WordPress · Soporte continuo",
+            "category": "Mantenimiento",
             "tags": "Mantenimiento, Rendimiento",
-            "image": "shopify://shop_images/vimly.png",
-            "url": "vimly.com"
+            "url": "vimly.com",
+            "image": "shopify://shop_images/vimly.png"
           }
         },
         "proj_2": {
           "type": "project",
           "settings": {
             "title": "NEO4IC",
-            "category": "Shopify",
             "meta": "Shopify · Rediseño y CRO",
+            "category": "Shopify",
             "tags": "Shopify, CRO",
-            "asset_slug": "neo4ic",
-            "url": "neo4ic.com"
+            "url": "neo4ic.com",
+            "asset_slug": "neo4ic"
           }
         },
         "proj_3": {
           "type": "project",
           "settings": {
             "title": "Daily Melt",
-            "category": "Shopify",
             "meta": "Shopify · Ecommerce",
+            "category": "Shopify",
             "tags": "Shopify, Ecommerce",
+            "url": "dailymelt.co",
             "asset_slug": "dailymelt",
-            "image": "shopify://shop_images/daily_melt.png",
-            "url": "dailymelt.co"
+            "image": "shopify://shop_images/daily_melt.png"
           }
         },
         "proj_4": {
           "type": "project",
           "settings": {
             "title": "Dr. Schär México",
-            "category": "Shopify",
             "meta": "Shopify · Migración",
+            "category": "Shopify",
             "tags": "Shopify, Migración",
+            "url": "drschaer.com",
             "asset_slug": "schar",
-            "image": "shopify://shop_images/schar.png",
-            "url": "drschaer.com"
+            "image": "shopify://shop_images/schar.png"
           }
         },
         "proj_5": {
           "type": "project",
           "settings": {
             "title": "Aiklo",
-            "category": "Shopify",
             "meta": "Shopify · Tienda online",
+            "category": "Shopify",
             "tags": "Shopify, Ecommerce",
+            "url": "aiklo.com",
             "asset_slug": "aiklo",
-            "image": "shopify://shop_images/aiklo.png",
-            "url": "aiklo.com"
+            "image": "shopify://shop_images/aiklo.png"
           }
         },
         "proj_6": {
           "type": "project",
           "settings": {
             "title": "Grupo Belleza",
-            "category": "Shopify",
             "meta": "Shopify · Ecommerce",
+            "category": "Shopify",
             "tags": "Shopify, Diseño",
+            "url": "grupobelleza.com",
             "asset_slug": "grupobelleza",
-            "image": "shopify://shop_images/grupo_belleza.png",
-            "url": "grupobelleza.com"
+            "image": "shopify://shop_images/grupo_belleza.png"
           }
         },
         "proj_7": {
           "type": "project",
           "settings": {
             "title": "Alicia Psicología",
-            "category": "WordPress",
             "meta": "WordPress · Elementor",
+            "category": "WordPress",
             "tags": "WordPress, Servicios",
+            "url": "aliciapsicologia.com",
             "asset_slug": "alicia",
-            "image": "shopify://shop_images/alicia_psicologia_elementor.png",
-            "url": "aliciapsicologia.com"
+            "image": "shopify://shop_images/alicia_psicologia_elementor.png"
           }
         },
         "proj_8": {
           "type": "project",
           "settings": {
             "title": "Altea Educativa",
-            "category": "WordPress",
             "meta": "WordPress · Elementor",
+            "category": "WordPress",
             "tags": "WordPress, Educación",
+            "url": "alteaeducativa.com",
             "asset_slug": "altea",
-            "image": "shopify://shop_images/altea_educativa_elementor.png",
-            "url": "alteaeducativa.com"
+            "image": "shopify://shop_images/altea_educativa_elementor.png"
           }
         },
         "proj_9": {
           "type": "project",
           "settings": {
             "title": "e-Finanzia",
-            "category": "WordPress",
             "meta": "WordPress · Web corporativa",
+            "category": "WordPress",
             "tags": "WordPress, Finanzas",
+            "url": "efinanzia.com",
             "asset_slug": "efinanzia",
-            "image": "shopify://shop_images/efinanzia.png",
-            "url": "efinanzia.com"
+            "image": "shopify://shop_images/efinanzia.png"
           }
         },
         "proj_10": {
           "type": "project",
           "settings": {
             "title": "AMH Growth",
-            "category": "WordPress",
             "meta": "WordPress · Elementor",
+            "category": "WordPress",
             "tags": "WordPress, Agencia",
+            "url": "amhgrowth.com",
             "asset_slug": "amh",
-            "image": "shopify://shop_images/amh_growth_elementor.png",
-            "url": "amhgrowth.com"
+            "image": "shopify://shop_images/amh_growth_elementor.png"
           }
         },
         "proj_11": {
           "type": "project",
           "settings": {
             "title": "Cacaoastax",
-            "category": "WooCommerce",
             "meta": "WooCommerce · Tienda online",
+            "category": "WooCommerce",
             "tags": "WooCommerce, Ecommerce",
+            "url": "cacaoastax.com",
             "asset_slug": "cacaoastax",
-            "image": "shopify://shop_images/cacaoastax_elementor.png",
-            "url": "cacaoastax.com"
+            "image": "shopify://shop_images/cacaoastax_elementor.png"
           }
         },
         "proj_12": {
           "type": "project",
           "settings": {
             "title": "Dolmians Rentals",
-            "category": "WordPress",
             "meta": "WordPress · Elementor",
+            "category": "WordPress",
             "tags": "WordPress, Inmobiliario",
+            "url": "dolmiansrentals.com",
             "asset_slug": "dolmians",
-            "image": "shopify://shop_images/dolmians_rentals_elementor.png",
-            "url": "dolmiansrentals.com"
+            "image": "shopify://shop_images/dolmians_rentals_elementor.png"
           }
         },
         "proj_13": {
           "type": "project",
           "settings": {
             "title": "SOFE Interiorismo",
-            "category": "WordPress",
             "meta": "WordPress · Elementor",
+            "category": "WordPress",
             "tags": "WordPress, Interiorismo",
+            "url": "sofeinteriorismo.com",
             "asset_slug": "sofe",
-            "image": "shopify://shop_images/sofe_interiorismo_elementor.png",
-            "url": "sofeinteriorismo.com"
+            "image": "shopify://shop_images/sofe_interiorismo_elementor.png"
           }
         },
         "proj_14": {
           "type": "project",
           "settings": {
             "title": "Locos por el Golf",
-            "category": "WordPress",
             "meta": "WordPress · Elementor",
+            "category": "WordPress",
             "tags": "WordPress, Comunidad",
+            "url": "locosporelgolf.com",
             "asset_slug": "golf",
-            "image": "shopify://shop_images/locos_por_el_golf_elementor.png",
-            "url": "locosporelgolf.com"
+            "image": "shopify://shop_images/locos_por_el_golf_elementor.png"
           }
         },
         "proj_15": {
           "type": "project",
           "settings": {
             "title": "Centro Taiji",
-            "category": "WordPress",
             "meta": "WordPress · Elementor",
+            "category": "WordPress",
             "tags": "WordPress, Bienestar",
+            "url": "centrotaiji.com",
             "asset_slug": "taiji",
-            "image": "shopify://shop_images/centro_taiji_elementor.png",
-            "url": "centrotaiji.com"
+            "image": "shopify://shop_images/centro_taiji_elementor.png"
           }
         }
       },
@@ -273,20 +282,10 @@
         "proj_15"
       ],
       "settings": {
-        "color_scheme": "scheme-2",
-        "layout_mode": "grid",
         "heading": "Todos los proyectos",
         "heading_accent": "",
-        "subtitle": "Haz clic en cualquier captura para abrir el sitio completo dentro del visor.",
         "see_all_label": "Cotizar mi proyecto",
-        "see_all_url": "/#cotizar",
-        "enable_anim": true,
-        "auto_scroll": false,
-        "auto_scroll_speed": 35,
-        "hover_zoom": 104,
-        "heading_tag": "h2",
-        "subheading_tag": "h3",
-        "body_tag": "p"
+        "see_all_url": "/#cotizar"
       }
     },
     "quote": {
