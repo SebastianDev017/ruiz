@@ -284,7 +284,7 @@
     "quote": {
       "type": "rd-quote-band",
       "settings": {
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-4",
         "heading": "¿Necesitas una web, tienda o app nueva?",
         "subtitle": "Se cotiza aparte. Cuéntanos qué necesitas y te enviamos la propuesta con link de pago.",
         "cta_label": "Pedir mi cotización",
