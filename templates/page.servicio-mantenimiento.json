@@ -266,19 +266,11 @@
             "question": "¿Qué pasa si me quedo sin horas?",
             "answer": "Compras una bolsa de horas extra solo cuando la necesites."
           }
-        },
-        "q3": {
-          "type": "question",
-          "settings": {
-            "question": "¿Puedo cancelar cuando quiera?",
-            "answer": "[CONFIRMA TU POLÍTICA DE CANCELACIÓN]"
-          }
         }
       },
       "block_order": [
         "q1",
-        "q2",
-        "q3"
+        "q2"
       ],
       "settings": {
         "color_scheme": "scheme-1",
