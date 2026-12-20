@@ -129,7 +129,7 @@
     "audience": {
       "type": "rd-service-audience",
       "settings": {
-        "color_scheme": "scheme-2",
+        "color_scheme": "scheme-3",
         "layout_style": "architectural_frame",
         "heading": "¿Para quién es?",
         "statement": "Para marcas que quieren una tienda distinta a las demás, y para agencias que necesitan un developer de temas.",
