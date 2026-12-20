@@ -182,14 +182,14 @@
           "type": "question",
           "settings": {
             "question": "¿Cuánto cuesta una tienda Shopify?",
-            "answer": "[AÑADE RANGO DE PRECIO]. Se cotiza según catálogo y personalización."
+            "answer": "Apartir de $300 dólares américanos (USD). Se cotiza según catálogo y personalización."
           }
         },
         "q2": {
           "type": "question",
           "settings": {
             "question": "¿Puedo migrar mi tienda actual?",
-            "answer": "Sí, lo vemos en la propuesta. [CONFIRMA QUÉ MIGRACIONES OFRECES]"
+            "answer": "Sí, lo vemos en la propuesta."
           }
         }
       },
@@ -209,7 +209,7 @@
     "quote": {
       "type": "rd-quote-band",
       "settings": {
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-4",
         "heading": "¿Quieres cotizar tu tienda Shopify?",
         "subtitle": "Cuéntanos qué vendes y a quién. Recibes una propuesta con alcance claro y link de pago.",
         "cta_label": "Pedir mi cotización",
