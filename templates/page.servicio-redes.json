@@ -49,7 +49,7 @@
           "settings": {
             "icon": "speed",
             "label": "Reporte de resultados",
-            "detail": "Reporte de resultados. [CONFIRMA LA FRECUENCIA]"
+            "detail": "Reporte de resultados acordado al activar el servicio (actualmente en stand by)."
           }
         }
       },
@@ -66,7 +66,7 @@
         "breadcrumb_label": "Gestión de redes sociales",
         "service_name": "Gestión de redes sociales",
         "heading": "Gestión de redes sociales para que tu marca se vea y se recuerde",
-        "intro": "Nos encargamos de tus redes con estrategia, contenido y constancia, para que tú te dediques a tu negocio.",
+        "intro": "Este servicio está actualmente en stand by mientras priorizamos desarrollo web, ecommerce, temas Shopify y mantenimiento. Déjanos tus datos si quieres entrar en lista de espera.",
         "primary_label": "Pedir mi cotización",
         "secondary_label": "Ver proyectos",
         "secondary_url": "/#proyectos",
@@ -119,7 +119,7 @@
         "i5": {
           "type": "item",
           "settings": {
-            "text": "Reporte de resultados. [CONFIRMA LA FRECUENCIA]"
+            "text": "Reporte de resultados (disponible al reactivar el servicio)."
           }
         }
       },
@@ -180,15 +180,15 @@
         "q1": {
           "type": "question",
           "settings": {
-            "question": "¿Qué redes gestionan?",
-            "answer": "[CONFIRMA LAS REDES QUE OFRECES]."
+            "question": "¿Está disponible actualmente?",
+            "answer": "Por ahora la gestión de redes sociales queda en stand by. Puedes escribirnos para apuntarte a la lista de espera o revisar nuestros servicios activos de web, ecommerce y mantenimiento."
           }
         },
         "q2": {
           "type": "question",
           "settings": {
             "question": "¿Cuánto cuesta?",
-            "answer": "[AÑADE RANGO DE PRECIO]. Depende de las redes y de la frecuencia de publicación."
+            "answer": "Al estar en stand by no tenemos tarifas públicas activas en este momento. Cuando reactivemos el servicio lo confirmaremos en la propuesta según redes y frecuencia."
           }
         }
       },

@@ -1,0 +1,192 @@
+{
+  "sections": {
+    "faq_general": {
+      "type": "rd-service-faq",
+      "blocks": {
+        "g1": {
+          "type": "question",
+          "settings": {
+            "question": "¿Qué servicios ofrece Ruiz Digital actualmente?",
+            "answer": "Creación de páginas web (desde $150 USD), tiendas Shopify y ecommerce (desde $200 USD), temas Shopify OS 2.0 a medida (desde $500 USD), CRO, mantenimiento web mensual y gestión promocional de hosting y dominio por $8 USD/mes. La gestión de redes sociales queda actualmente en stand by."
+          }
+        },
+        "g2": {
+          "type": "question",
+          "settings": {
+            "question": "¿Cuánto cuesta una página web o una tienda online?",
+            "answer": "Las páginas web parten desde $150 USD. Las tiendas ecommerce y desarrollos Shopify parten desde $200 USD, y los temas Shopify a medida desde $500 USD. El precio final depende del número de páginas, catálogo e integraciones."
+          }
+        },
+        "g3": {
+          "type": "question",
+          "settings": {
+            "question": "¿Cuánto tarda el primer prototipo?",
+            "answer": "En promedio alrededor de 1 semana para entregarte un primer prototipo navegable, sobre el que revisamos y ajustamos detalles hasta dejar tu web lista."
+          }
+        },
+        "g4": {
+          "type": "question",
+          "settings": {
+            "question": "¿Trabajan con agencias?",
+            "answer": "Sí. Trabajamos como equipo técnico white-label para agencias en Estados Unidos y España, con horas en bloque y gestión de varios sitios bajo tu marca."
+          }
+        }
+      },
+      "block_order": [
+        "g1",
+        "g2",
+        "g3",
+        "g4"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout_style": "split_sticky",
+        "heading": "Preguntas frecuentes",
+        "heading_tag": "h1",
+        "subheading_tag": "h3",
+        "body_tag": "p"
+      }
+    },
+    "faq_hosting": {
+      "type": "rd-service-faq",
+      "blocks": {
+        "h1": {
+          "type": "question",
+          "settings": {
+            "question": "¿Qué incluye la gestión de hosting y dominio por $8 USD/mes?",
+            "answer": "Incluye alojamiento optimizado, renovación y gestión técnica del dominio principal, certificado SSL, backups diarios externos, monitoreo y migración inicial asistida desde tu proveedor del Kit Digital."
+          }
+        },
+        "h2": {
+          "type": "question",
+          "settings": {
+            "question": "¿Se va a caer mi web o perderé mis correos al migrar?",
+            "answer": "No. Clonamos y validamos una copia completa en paralelo, conservamos tus registros MX y de correo tal cual están y ejecutamos el cambio de DNS sin cortes."
+          }
+        },
+        "h3": {
+          "type": "question",
+          "settings": {
+            "question": "¿El dominio sigue siendo propiedad de mi empresa?",
+            "answer": "Sí, siempre. Gestionamos la renovación y la parte técnica, pero el dominio pertenece a tu negocio y te entregamos el código de transferencia cuando lo necesites."
+          }
+        }
+      },
+      "block_order": [
+        "h1",
+        "h2",
+        "h3"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "layout_style": "centered_ledger",
+        "heading": "Hosting y dominio $8/mes (Kit Digital)",
+        "heading_tag": "h2",
+        "subheading_tag": "h3",
+        "body_tag": "p"
+      }
+    },
+    "faq_mantenimiento": {
+      "type": "rd-service-faq",
+      "blocks": {
+        "m1": {
+          "type": "question",
+          "settings": {
+            "question": "¿Qué planes de mantenimiento web tienen?",
+            "answer": "Ofrecemos Esencial (3 horas mensuales de cambios menores, seguridad y backups), Crecimiento (15 horas, velocidad y SEO técnico, $250 USD/mes), Pro (40 horas prioritarias, informe y llamada mensual, $500 USD/mes) y Agencia white-label."
+          }
+        },
+        "m2": {
+          "type": "question",
+          "settings": {
+            "question": "¿Cómo pago el mantenimiento y los proyectos?",
+            "answer": "En dólares (USD) con PayPal. En los planes de mantenimiento puedes elegir soporte de 1, 3 o 6 meses desde la ficha del plan."
+          }
+        },
+        "m3": {
+          "type": "question",
+          "settings": {
+            "question": "¿Qué pasa si me quedo sin horas en el mes?",
+            "answer": "Puedes comprar una bolsa de horas extra únicamente cuando la necesites, sin cambiar de plan."
+          }
+        },
+        "m4": {
+          "type": "question",
+          "settings": {
+            "question": "¿Puedo cancelar cuando quiera?",
+            "answer": "Puedes cancelar o pausar tu plan antes de la siguiente renovación; nos escribes y lo gestionamos sin permanencia forzosa."
+          }
+        }
+      },
+      "block_order": [
+        "m1",
+        "m2",
+        "m3",
+        "m4"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "layout_style": "split_sticky",
+        "heading": "Mantenimiento, horas y pagos",
+        "heading_tag": "h2",
+        "subheading_tag": "h3",
+        "body_tag": "p"
+      }
+    },
+    "faq_tecnico": {
+      "type": "rd-service-faq",
+      "blocks": {
+        "t1": {
+          "type": "question",
+          "settings": {
+            "question": "¿Shopify o WooCommerce?",
+            "answer": "Depende de tu catálogo, tu presupuesto y cómo vas a cobrar. Lo evaluamos contigo en la propuesta para elegir la opción más rentable."
+          }
+        },
+        "t2": {
+          "type": "question",
+          "settings": {
+            "question": "¿Podré editar mi tema Shopify después?",
+            "answer": "Sí. Construimos secciones nativas OS 2.0 editables directamente desde el personalizador de Shopify, sin depender de código para cada cambio."
+          }
+        },
+        "t3": {
+          "type": "question",
+          "settings": {
+            "question": "¿Una web o tienda nueva está incluida en el plan mensual?",
+            "answer": "No. Los proyectos nuevos se cotizan aparte con propuesta clara y link de pago; el plan mensual cubre soporte, seguridad, velocidad y mejoras continuas."
+          }
+        }
+      },
+      "block_order": [
+        "t1",
+        "t2",
+        "t3"
+      ],
+      "settings": {
+        "color_scheme": "scheme-3",
+        "layout_style": "centered_ledger",
+        "heading": "Desarrollo Shopify y WordPress",
+        "heading_tag": "h2",
+        "subheading_tag": "h3",
+        "body_tag": "p"
+      }
+    },
+    "quote": {
+      "type": "rd-quote-band",
+      "settings": {
+        "color_scheme": "scheme-4",
+        "heading": "¿Te quedó alguna duda sobre tu proyecto?",
+        "subtitle": "Agenda una llamada de 30 minutos o envíanos tu caso y te respondemos con propuesta clara.",
+        "cta_label": "Pedir mi cotización"
+      }
+    }
+  },
+  "order": [
+    "faq_general",
+    "faq_hosting",
+    "faq_mantenimiento",
+    "faq_tecnico",
+    "quote"
+  ]
+}

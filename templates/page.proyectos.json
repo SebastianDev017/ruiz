@@ -1,0 +1,307 @@
+{
+  "sections": {
+    "featured": {
+      "type": "rd-featured-projects",
+      "blocks": {
+        "feat_1": {
+          "type": "project",
+          "settings": {
+            "title": "Cucuyo Home",
+            "category": "Shopify",
+            "meta": "Shopify · Tema OS 2.0 a medida",
+            "tags": "Shopify, Liquid, Tema custom",
+            "asset_slug": "cucuyo",
+            "url": "cucuyohome.com"
+          }
+        },
+        "feat_2": {
+          "type": "project",
+          "settings": {
+            "title": "Daily Melt",
+            "category": "Shopify",
+            "meta": "Shopify · Ecommerce y conversión",
+            "tags": "Shopify, Ecommerce, CRO",
+            "asset_slug": "dailymelt",
+            "image": "shopify://shop_images/daily_melt.png",
+            "url": "dailymelt.co"
+          }
+        },
+        "feat_3": {
+          "type": "project",
+          "settings": {
+            "title": "NEO4IC",
+            "category": "Shopify",
+            "meta": "Shopify · Rediseño y CRO",
+            "tags": "Shopify, CRO, Rediseño",
+            "asset_slug": "neo4ic",
+            "url": "neo4ic.com"
+          }
+        },
+        "feat_4": {
+          "type": "project",
+          "settings": {
+            "title": "Dr. Schär México",
+            "category": "Shopify",
+            "meta": "Shopify · Migración y desarrollo",
+            "tags": "Shopify, Migración, Ecommerce",
+            "asset_slug": "schar",
+            "image": "shopify://shop_images/schar.png",
+            "url": "drschaer.com"
+          }
+        }
+      },
+      "block_order": [
+        "feat_1",
+        "feat_2",
+        "feat_3",
+        "feat_4"
+      ],
+      "settings": {
+        "color_scheme": "scheme-1",
+        "heading": "Proyectos",
+        "heading_accent": "destacados",
+        "subtitle": "Tiendas Shopify, webs corporativas y sitios en mantenimiento real para marcas y agencias en Estados Unidos y España.",
+        "see_all_label": "Ver catálogo completo",
+        "see_all_url": "#proyectos",
+        "enable_stack_anim": true,
+        "stack_scale": 94,
+        "stack_scrub": 8,
+        "card_dim_opacity": 0,
+        "hover_zoom": 103,
+        "heading_tag": "h1",
+        "subheading_tag": "h3",
+        "body_tag": "p"
+      }
+    },
+    "catalog": {
+      "type": "rd-projects",
+      "blocks": {
+        "proj_1": {
+          "type": "project",
+          "settings": {
+            "title": "Vimly",
+            "category": "Mantenimiento",
+            "meta": "WordPress · Soporte continuo",
+            "tags": "Mantenimiento, Rendimiento",
+            "image": "shopify://shop_images/vimly.png",
+            "url": "vimly.com"
+          }
+        },
+        "proj_2": {
+          "type": "project",
+          "settings": {
+            "title": "NEO4IC",
+            "category": "Shopify",
+            "meta": "Shopify · Rediseño y CRO",
+            "tags": "Shopify, CRO",
+            "asset_slug": "neo4ic",
+            "url": "neo4ic.com"
+          }
+        },
+        "proj_3": {
+          "type": "project",
+          "settings": {
+            "title": "Daily Melt",
+            "category": "Shopify",
+            "meta": "Shopify · Ecommerce",
+            "tags": "Shopify, Ecommerce",
+            "asset_slug": "dailymelt",
+            "image": "shopify://shop_images/daily_melt.png",
+            "url": "dailymelt.co"
+          }
+        },
+        "proj_4": {
+          "type": "project",
+          "settings": {
+            "title": "Dr. Schär México",
+            "category": "Shopify",
+            "meta": "Shopify · Migración",
+            "tags": "Shopify, Migración",
+            "asset_slug": "schar",
+            "image": "shopify://shop_images/schar.png",
+            "url": "drschaer.com"
+          }
+        },
+        "proj_5": {
+          "type": "project",
+          "settings": {
+            "title": "Aiklo",
+            "category": "Shopify",
+            "meta": "Shopify · Tienda online",
+            "tags": "Shopify, Ecommerce",
+            "asset_slug": "aiklo",
+            "image": "shopify://shop_images/aiklo.png",
+            "url": "aiklo.com"
+          }
+        },
+        "proj_6": {
+          "type": "project",
+          "settings": {
+            "title": "Grupo Belleza",
+            "category": "Shopify",
+            "meta": "Shopify · Ecommerce",
+            "tags": "Shopify, Diseño",
+            "asset_slug": "grupobelleza",
+            "image": "shopify://shop_images/grupo_belleza.png",
+            "url": "grupobelleza.com"
+          }
+        },
+        "proj_7": {
+          "type": "project",
+          "settings": {
+            "title": "Alicia Psicología",
+            "category": "WordPress",
+            "meta": "WordPress · Elementor",
+            "tags": "WordPress, Servicios",
+            "asset_slug": "alicia",
+            "image": "shopify://shop_images/alicia_psicologia_elementor.png",
+            "url": "aliciapsicologia.com"
+          }
+        },
+        "proj_8": {
+          "type": "project",
+          "settings": {
+            "title": "Altea Educativa",
+            "category": "WordPress",
+            "meta": "WordPress · Elementor",
+            "tags": "WordPress, Educación",
+            "asset_slug": "altea",
+            "image": "shopify://shop_images/altea_educativa_elementor.png",
+            "url": "alteaeducativa.com"
+          }
+        },
+        "proj_9": {
+          "type": "project",
+          "settings": {
+            "title": "e-Finanzia",
+            "category": "WordPress",
+            "meta": "WordPress · Web corporativa",
+            "tags": "WordPress, Finanzas",
+            "asset_slug": "efinanzia",
+            "image": "shopify://shop_images/efinanzia.png",
+            "url": "efinanzia.com"
+          }
+        },
+        "proj_10": {
+          "type": "project",
+          "settings": {
+            "title": "AMH Growth",
+            "category": "WordPress",
+            "meta": "WordPress · Elementor",
+            "tags": "WordPress, Agencia",
+            "asset_slug": "amh",
+            "image": "shopify://shop_images/amh_growth_elementor.png",
+            "url": "amhgrowth.com"
+          }
+        },
+        "proj_11": {
+          "type": "project",
+          "settings": {
+            "title": "Cacaoastax",
+            "category": "WooCommerce",
+            "meta": "WooCommerce · Tienda online",
+            "tags": "WooCommerce, Ecommerce",
+            "asset_slug": "cacaoastax",
+            "image": "shopify://shop_images/cacaoastax_elementor.png",
+            "url": "cacaoastax.com"
+          }
+        },
+        "proj_12": {
+          "type": "project",
+          "settings": {
+            "title": "Dolmians Rentals",
+            "category": "WordPress",
+            "meta": "WordPress · Elementor",
+            "tags": "WordPress, Inmobiliario",
+            "asset_slug": "dolmians",
+            "image": "shopify://shop_images/dolmians_rentals_elementor.png",
+            "url": "dolmiansrentals.com"
+          }
+        },
+        "proj_13": {
+          "type": "project",
+          "settings": {
+            "title": "SOFE Interiorismo",
+            "category": "WordPress",
+            "meta": "WordPress · Elementor",
+            "tags": "WordPress, Interiorismo",
+            "asset_slug": "sofe",
+            "image": "shopify://shop_images/sofe_interiorismo_elementor.png",
+            "url": "sofeinteriorismo.com"
+          }
+        },
+        "proj_14": {
+          "type": "project",
+          "settings": {
+            "title": "Locos por el Golf",
+            "category": "WordPress",
+            "meta": "WordPress · Elementor",
+            "tags": "WordPress, Comunidad",
+            "asset_slug": "golf",
+            "image": "shopify://shop_images/locos_por_el_golf_elementor.png",
+            "url": "locosporelgolf.com"
+          }
+        },
+        "proj_15": {
+          "type": "project",
+          "settings": {
+            "title": "Centro Taiji",
+            "category": "WordPress",
+            "meta": "WordPress · Elementor",
+            "tags": "WordPress, Bienestar",
+            "asset_slug": "taiji",
+            "image": "shopify://shop_images/centro_taiji_elementor.png",
+            "url": "centrotaiji.com"
+          }
+        }
+      },
+      "block_order": [
+        "proj_1",
+        "proj_2",
+        "proj_3",
+        "proj_4",
+        "proj_5",
+        "proj_6",
+        "proj_7",
+        "proj_8",
+        "proj_9",
+        "proj_10",
+        "proj_11",
+        "proj_12",
+        "proj_13",
+        "proj_14",
+        "proj_15"
+      ],
+      "settings": {
+        "color_scheme": "scheme-2",
+        "layout_mode": "grid",
+        "heading": "Todos los proyectos",
+        "heading_accent": "",
+        "subtitle": "Haz clic en cualquier captura para abrir el sitio completo dentro del visor.",
+        "see_all_label": "Cotizar mi proyecto",
+        "see_all_url": "/#cotizar",
+        "enable_anim": true,
+        "auto_scroll": false,
+        "auto_scroll_speed": 35,
+        "hover_zoom": 104,
+        "heading_tag": "h2",
+        "subheading_tag": "h3",
+        "body_tag": "p"
+      }
+    },
+    "quote": {
+      "type": "rd-quote-band",
+      "settings": {
+        "color_scheme": "scheme-4",
+        "heading": "¿Quieres que tu próximo proyecto esté aquí?",
+        "subtitle": "Webs desde $150 USD, tiendas Shopify y ecommerce desde $200 USD, temas a medida desde $500 USD o mantenimiento mensual.",
+        "cta_label": "Pedir mi cotización"
+      }
+    }
+  },
+  "order": [
+    "featured",
+    "catalog",
+    "quote"
+  ]
+}

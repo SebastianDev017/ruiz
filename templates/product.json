@@ -118,7 +118,7 @@
           "type": "faq",
           "settings": {
             "question": "¿Puedo cancelar cuando quiera?",
-            "answer": "[CONFIRMA TU POLÍTICA DE CANCELACIÓN]"
+            "answer": "Puedes cancelar o pausar tu plan antes de la siguiente renovación; nos escribes y lo gestionamos sin permanencia forzosa."
           }
         }
       },
@@ -140,7 +140,7 @@
       "settings": {
         "color_scheme": "",
         "badge": "Más elegido",
-        "fallback_lead": "<strong>Para que tu web mejore.</strong> Todo lo anterior, [X] horas, velocidad y SEO técnico.",
+        "fallback_lead": "<strong>Para que tu web mejore.</strong> Seguridad, backups, velocidad, SEO técnico y las horas de cambios incluidas en tu plan.",
         "plan_esencial": "mantenimiento-web-esencial",
         "plan_crecimiento": "mantenimiento-web-crecimiento",
         "plan_pro": "mantenimiento-web-pro",
@@ -148,8 +148,8 @@
         "show_dynamic_checkout": false,
         "trust_note": "Precios en USD. Pagas cada mes con PayPal.",
         "includes_heading": "Qué incluye",
-        "hours_heading": "¿Cómo funcionan tus [X] horas al mes?",
-        "hours_intro": "Cada mes dispones de <strong>[X] horas</strong> incluidas en el plan. Pides lo que necesitas, ejecutamos tus mejoras y ves tus horas del mes.",
+        "hours_heading": "¿Cómo funcionan tus horas al mes?",
+        "hours_intro": "Cada mes dispones de las horas incluidas en tu plan (3 h en Esencial, 15 h en Crecimiento o 40 h en Pro). Pides lo que necesitas, ejecutamos tus mejoras y ves tu saldo del mes.",
         "hours_label_1": "Cómo se descuentan",
         "hours_text_1": "Cada cambio o mejora que pides se descuenta de tu saldo disponible según el tiempo trabajado.",
         "hours_label_2": "Si te quedas sin horas",
