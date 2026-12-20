@@ -204,7 +204,7 @@
         "compare_price_fallback": "Antes $19/mes",
         "promo_highlights": "Migración asistida sin tumbar tu web ni tus correos|Renovación y gestión de dominio + DNS + SSL incluidos|Backups automáticos diarios externos y monitoreo 24/7|Precio fijo promocional para webs que salen del Kit Digital",
         "show_summary": true,
-        "multiply_qty_by_months": false,
+        "multiply_qty_by_months": true,
         "cta_label": "Activar hosting por $8/mes",
         "fallback_cta_url": "/collections/all",
         "show_dynamic_checkout": false,
