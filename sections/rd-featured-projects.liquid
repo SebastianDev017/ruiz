@@ -11,6 +11,16 @@
   id="destacados"
   aria-label="{{ section.settings.heading | default: 'Proyectos destacados' | escape }}"
 >
+  <style>
+    main > .shopify-section:first-child .featured-work {
+      padding-top: clamp(118px, 12vw, 148px);
+    }
+    @media (max-width: 760px) {
+      main > .shopify-section:first-child .featured-work {
+        padding-top: clamp(98px, 16vw, 122px);
+      }
+    }
+  </style>
   <div class="wrap work-head">
     <div>
       <{{ heading_tag }} class="display rd-t-{{ heading_tag }}">

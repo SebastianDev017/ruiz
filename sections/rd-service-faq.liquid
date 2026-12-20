@@ -9,6 +9,16 @@
   class="sec svc-faq svc-faq--{{ layout_style }} color-{{ section.settings.color_scheme | default: 'scheme-1' }} rd-scheme"
   id="svc-faq-{{ section.id }}"
 >
+  <style>
+    main > .shopify-section:first-child #svc-faq-{{ section.id }} {
+      padding-top: clamp(118px, 12vw, 148px);
+    }
+    @media (max-width: 760px) {
+      main > .shopify-section:first-child #svc-faq-{{ section.id }} {
+        padding-top: clamp(98px, 16vw, 122px);
+      }
+    }
+  </style>
   <div class="wrap svc-faq-wrap" id="faq">
     <div class="svc-faq-layout">
       <div class="svc-faq-head">
