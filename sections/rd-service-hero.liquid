@@ -2,11 +2,17 @@
   assign hero_layout = section.settings.hero_layout | default: 'split_device'
   assign showcase_file = section.settings.showcase_asset | default: 'rd-full-aiklo.webp'
   assign showcase_url = section.settings.showcase_url | default: 'aiklo.es'
-  assign showcase_src = showcase_file | asset_url
+  assign showcase_asset_file = showcase_file
+  if showcase_file == 'rd-full-cucuyo.png'
+    assign showcase_asset_file = 'rd-full-cucuyo.webp'
+  endif
+  assign showcase_src = showcase_asset_file | asset_url
   assign showcase_h = 4104
   case showcase_file
     when 'rd-full-amh.webp'
       assign showcase_h = 2733
+    when 'rd-full-cucuyo.png', 'rd-full-cucuyo.webp'
+      assign showcase_h = 5254
     when 'rd-full-dolmians.webp'
       assign showcase_h = 3055
     when 'rd-full-efinanzia.webp'
@@ -21,8 +27,7 @@
   assign use_cucuyo_preview = false
   if section.settings.showcase_image != blank
     assign showcase_src = section.settings.showcase_image | image_url: width: 1440
-  elsif showcase_file == 'rd-full-cucuyo.png' and hero_layout == 'code_blueprint'
-    assign showcase_src = 'rd-full-cucuyo.webp' | asset_url
+  elsif showcase_file == 'rd-full-cucuyo.png' or showcase_file == 'rd-full-cucuyo.webp'
     assign use_cucuyo_preview = true
   endif
   assign heading_text = section.settings.heading | default: page.title
@@ -97,7 +102,7 @@
     </span>
     <span class="svc-viewport">
       {%- if section.settings.showcase_image != blank -%}
-        {{ section.settings.showcase_image | image_url: width: 1440 | image_tag: class: 'svc-shot', loading: 'eager', decoding: 'async', alt: shot_alt }}
+        {{ section.settings.showcase_image | image_url: width: 1440 | image_tag: class: 'svc-shot', loading: 'eager', decoding: 'async', fetchpriority: 'high', alt: shot_alt }}
       {%- elsif use_cucuyo_preview -%}
         {%- assign preview_sizes = '(max-width: 980px) calc(100vw - 40px), (max-width: 1400px) 50vw, 704px' -%}
         <picture>
@@ -118,6 +123,7 @@
             height="2275"
             loading="eager"
             decoding="async"
+            fetchpriority="high"
           >
         </picture>
       {%- else -%}
@@ -129,6 +135,7 @@
           height="{{ showcase_h }}"
           loading="eager"
           decoding="async"
+          fetchpriority="high"
         >
       {%- endif -%}
     </span>

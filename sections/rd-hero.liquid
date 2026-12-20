@@ -44,7 +44,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: center !important;
+    object-position: center;
     opacity: 0.08;
     filter: grayscale(100%) contrast(1.06);
   }
@@ -684,6 +684,7 @@
 {%- capture card_sizes -%}
   (max-width: 1024px) and (prefers-reduced-motion: reduce) {{ reduced_motion_card_size }}, (max-width: 360px) 144px, (max-width: 1024px) clamp(160px, 42vw, 220px), {{ desktop_card_size }}
 {%- endcapture -%}
+{%- assign card_sizes = card_sizes | strip -%}
 
 <section class="hero hero-boxed hero-split color-{{ section.settings.color_scheme | default: 'scheme-1' }} rd-scheme" id="hero-{{ section.id }}">
   <div class="hero-shell">
@@ -808,14 +809,22 @@
                     assign card_srcset = ''
                     assign img_w = 1280
                     assign img_h = 800
+                    assign has_region_crop = false
                     if block.settings.image != blank
                       assign card_image = block.settings.image
-                      assign crop_w = card_image.height | times: 4 | divided_by: 3 | at_most: card_image.width
-                      assign crop_h = crop_w | times: 3 | divided_by: 4 | at_least: 1
-                      assign crop_left = card_image.width | minus: crop_w | divided_by: 2
-                      assign img_w = crop_w | at_most: 720
-                      assign img_h = img_w | times: crop_h | divided_by: crop_w | at_least: 1
-                      assign card_src = card_image | image_url: width: img_w, crop: 'region', crop_left: crop_left, crop_top: 0, crop_width: crop_w, crop_height: crop_h
+                      if card_image.width > 0 and card_image.height > 0
+                        assign has_region_crop = true
+                        assign crop_w = card_image.height | times: 4 | divided_by: 3 | at_most: card_image.width
+                        assign crop_h = crop_w | times: 3 | divided_by: 4 | at_least: 1
+                        assign crop_left = card_image.width | minus: crop_w | divided_by: 2
+                        assign img_w = crop_w | at_most: 720
+                        assign img_h = img_w | times: crop_h | divided_by: crop_w | at_least: 1
+                        assign card_src = card_image | image_url: width: img_w, crop: 'region', crop_left: crop_left, crop_top: 0, crop_width: crop_w, crop_height: crop_h
+                      else
+                        assign img_w = 720
+                        assign img_h = 540
+                        assign card_src = card_image | image_url: width: img_w
+                      endif
                       assign full_src = card_image | image_url: width: 1600
                     elsif slug != blank
                       assign work_asset = 'rd-work-' | append: slug | append: '.webp'
@@ -914,7 +923,9 @@
                     endif
                     assign card_title = block.settings.title | default: 'Proyecto Ruiz Digital'
                     assign primary_loading = 'lazy'
-                    if col_count <= 2
+                    if col_str == '1' and col_count <= 3
+                      assign primary_loading = 'eager'
+                    elsif col_count <= 2
                       assign primary_loading = 'eager'
                     endif
                   -%}
@@ -925,11 +936,16 @@
                       {%- for candidate in card_widths -%}
                         {%- assign candidate_width = candidate | plus: 0 -%}
                         {%- if candidate_width < img_w -%}
-                          {{ card_image | image_url: width: candidate_width, crop: 'region', crop_left: crop_left, crop_top: 0, crop_width: crop_w, crop_height: crop_h }} {{ candidate_width }}w,
+                          {%- if has_region_crop -%}
+                            {{ card_image | image_url: width: candidate_width, crop: 'region', crop_left: crop_left, crop_top: 0, crop_width: crop_w, crop_height: crop_h }} {{ candidate_width }}w,
+                          {%- else -%}
+                            {{ card_image | image_url: width: candidate_width }} {{ candidate_width }}w,
+                          {%- endif -%}
                         {%- endif -%}
                       {%- endfor -%}
                       {{ card_src }} {{ img_w }}w
                     {%- endcapture -%}
+                    {%- assign card_srcset = card_srcset | strip -%}
                   {%- endif -%}
 
                   {%- capture card_chrome -%}
