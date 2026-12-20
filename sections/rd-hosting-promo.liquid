@@ -559,7 +559,12 @@
 
   /* Zone 1: Asymmetric Split Hero + Sticky Vault */
   #rd-hp-{{ section.id }} .hp-zone-hero {
-    padding-top: clamp(32px, 4.5vw, 56px);
+    padding-top: clamp(112px, 11vw, 138px);
+  }
+  @media (max-width: 760px) {
+    #rd-hp-{{ section.id }} .hp-zone-hero {
+      padding-top: clamp(96px, 16vw, 118px);
+    }
   }
   #rd-hp-{{ section.id }} .hp-hero-grid {
     display: grid;
@@ -595,7 +600,7 @@
   }
   #rd-hp-{{ section.id }} .hp-title {
     margin: 20px 0 0;
-    font-family: var(--font-heading, 'Syne', sans-serif);
+    font-family: var(--font-syne, 'Syne', sans-serif);
     font-size: clamp(2.15rem, 4.1vw, 3.65rem);
     font-weight: 700;
     line-height: 1.06;
@@ -635,7 +640,7 @@
     padding-left: 20px;
   }
   #rd-hp-{{ section.id }} .hp-spec-val {
-    font-family: var(--font-heading, 'Syne', sans-serif);
+    font-family: var(--font-syne, 'Syne', sans-serif);
     font-size: clamp(1.25rem, 1.8vw, 1.55rem);
     font-weight: 700;
     line-height: 1.1;
@@ -654,7 +659,7 @@
   }
   #rd-hp-{{ section.id }} .hp-sub-h2 {
     margin: 0 0 16px;
-    font-family: var(--font-heading, 'Syne', sans-serif);
+    font-family: var(--font-syne, 'Syne', sans-serif);
     font-size: clamp(1.2rem, 1.6vw, 1.4rem);
     font-weight: 700;
     letter-spacing: -0.02em;
@@ -796,7 +801,7 @@
     gap: 6px 10px;
   }
   #rd-hp-{{ section.id }} .vault-price {
-    font-family: var(--font-heading, 'Syne', sans-serif);
+    font-family: var(--font-syne, 'Syne', sans-serif);
     font-size: clamp(2.5rem, 3.8vw, 3.25rem);
     font-weight: 700;
     line-height: 1;
@@ -1058,7 +1063,7 @@
   }
   #rd-hp-{{ section.id }} .hp-h2 {
     margin: 0;
-    font-family: var(--font-heading, 'Syne', sans-serif);
+    font-family: var(--font-syne, 'Syne', sans-serif);
     font-size: clamp(1.65rem, 2.8vw, 2.45rem);
     font-weight: 700;
     line-height: 1.12;
@@ -1175,7 +1180,7 @@
     border: 1px solid var(--acc, #C6F432);
     background: var(--bg, #0E0E10);
     color: var(--acc-text, var(--acc, #C6F432));
-    font-family: var(--font-heading, 'Syne', sans-serif);
+    font-family: var(--font-syne, 'Syne', sans-serif);
     font-size: 13px;
     font-weight: 700;
     display: inline-flex;
@@ -1193,7 +1198,7 @@
   }
   #rd-hp-{{ section.id }} .hp-step-title {
     margin: 0 0 8px;
-    font-family: var(--font-heading, 'Syne', sans-serif);
+    font-family: var(--font-syne, 'Syne', sans-serif);
     font-size: 1.15rem;
     font-weight: 700;
     line-height: 1.25;
@@ -1278,7 +1283,7 @@
   }
   #rd-hp-{{ section.id }} .hp-proj-title {
     margin: 0;
-    font-family: var(--font-heading, 'Syne', sans-serif);
+    font-family: var(--font-syne, 'Syne', sans-serif);
     font-size: 1.1rem;
     font-weight: 700;
     color: var(--fg, #F2F2EE);
@@ -1389,7 +1394,7 @@
     min-width: 0;
   }
   #rd-hp-{{ section.id }} .hp-mob-price strong {
-    font-family: var(--font-heading, 'Syne', sans-serif);
+    font-family: var(--font-syne, 'Syne', sans-serif);
     font-size: 1.35rem;
     color: var(--fg, #F2F2EE);
   }
@@ -1484,7 +1489,7 @@
       padding: 6px 0;
     }
     #rd-hp-{{ section.id }} .hp-cmp-table tbody th {
-      font-family: var(--font-heading, 'Syne', sans-serif);
+      font-family: var(--font-syne, 'Syne', sans-serif);
       font-size: 1.05rem;
       padding-bottom: 8px;
     }
