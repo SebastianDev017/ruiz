@@ -2,7 +2,7 @@
   assign heading_tag = section.settings.heading_tag | default: 'h1'
   assign body_tag = section.settings.body_tag | default: 'p'
 -%}
-<section class="svc-hero page-hero main-page color-{{ section.settings.color_scheme | default: 'scheme-1' }} rd-scheme" id="page-{{ section.id }}">
+<section class="svc-hero page-hero main-page rd-green color-{{ section.settings.color_scheme | default: 'scheme-1' }} rd-scheme" id="page-{{ section.id }}">
   <div class="wrap svc-hero-inner">
     <{{ heading_tag }} class="svc-title rd-t-{{ heading_tag }}"><span class="chrome">{{ page.title | escape }}</span></{{ heading_tag }}>
   </div>

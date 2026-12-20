@@ -4,7 +4,7 @@
 -%}
 <section class="svc-hero main-404 color-{{ section.settings.color_scheme | default: 'scheme-1' }} rd-scheme" id="nf-{{ section.id }}">
   <div class="wrap svc-hero-inner">
-    <div class="g-panel glass nf-panel">
+    <div class="g-panel glass nf-panel rd-green">
       <{{ heading_tag }} class="svc-title rd-t-{{ heading_tag }}" style="margin-top: 0;"><span class="chrome-acc">{{ 'not_found.title' | t }}</span></{{ heading_tag }}>
       <{{ body_tag }} class="lede nf-desc rd-t-{{ body_tag }} rd-text-block"><span class="tnum">Error {{ 'not_found.code' | t }}.</span> {{ 'not_found.description' | t }}</{{ body_tag }}>
       <div class="hero-ctas">

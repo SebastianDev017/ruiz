@@ -7,7 +7,7 @@
 -%}
 
 <section
-  class="sec svc-steps svc-steps--{{ layout_style }} color-{{ section.settings.color_scheme | default: 'scheme-1' }} rd-scheme"
+  class="sec svc-steps svc-steps--{{ layout_style }} color-{{ section.settings.color_scheme | default: 'scheme-1' }} rd-scheme{% if section.blocks.size > 0 %} rd-green{% endif %}"
   id="svc-steps-{{ section.id }}"
 >
   <div class="wrap svc-steps-wrap" id="como-trabajamos">

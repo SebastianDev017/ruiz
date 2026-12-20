@@ -6511,3 +6511,86 @@ html.rd-scroll-locked .rd-fab-stack {
     font-size: 12.5px;
   }
 }
+
+/* Accent surfaces for editorial bands and utility panels. */
+.rd-green,
+.rd-scheme.rd-green {
+  --bg: var(--acc, #C6F432);
+  --bg-fill: var(--bg);
+  --fg: var(--ink-on-acc, #0E0E10);
+  --acc-text: var(--fg);
+  --mut: var(--fg);
+  --muted: var(--fg);
+  --ink-2: var(--fg);
+  --ink-3: var(--fg);
+  --line: color-mix(in srgb, var(--fg) 42%, var(--bg));
+  --subtle-fill: color-mix(in srgb, var(--fg) 8%, var(--bg));
+  --surface-hover: var(--subtle-fill);
+  --btn-sec-border: var(--fg);
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.rd-green ::selection {
+  background: var(--fg);
+  color: var(--bg);
+}
+
+.rd-green :focus-visible {
+  outline-color: var(--fg);
+}
+
+.rd-green .btn-solid {
+  background: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+.rd-green .btn-solid:hover,
+.rd-green .btn-glass:hover {
+  background: var(--subtle-fill);
+  border-color: var(--fg);
+  color: var(--fg);
+}
+
+.services.rd-green .row:hover .row-cta,
+.services.rd-green .row-cta:focus-visible {
+  background: var(--fg);
+  border-color: var(--fg);
+  color: var(--bg);
+}
+
+.rd-green .btn-glass {
+  background: transparent;
+  border-color: var(--fg);
+  color: var(--fg);
+}
+
+.svc-steps.rd-green :is(.svc-steps-pill, .svc-steps-vmarker) {
+  --line: var(--fg);
+  --acc: var(--fg);
+}
+
+.rd-green-tint {
+  background: color-mix(in srgb, var(--acc, #C6F432) 17%, var(--card, #17171A));
+  border-color: var(--acc-border, rgba(198, 244, 50, 0.48));
+}
+
+.sec-head.rd-green-tint,
+.pdp-title-row.rd-green-tint {
+  padding: clamp(20px, 3vw, 36px);
+  border: 1px solid var(--acc-border, rgba(198, 244, 50, 0.48));
+  border-radius: 16px;
+}
+
+.sec-head.rd-green-tint h1,
+.main-page.rd-green h1,
+.main-404 .rd-green h1,
+.main-search .sec-head h1,
+.main-pwd .rd-green-tint h1 {
+  display: block !important;
+}
+
+.sec-head.rd-green-tint h1:last-child {
+  margin-bottom: 0;
+}

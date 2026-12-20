@@ -7,7 +7,7 @@
     <{{ heading_tag }} class="rd-t-{{ heading_tag }}">{{ 'cart.title' | t }}</{{ heading_tag }}>
 
     {%- if cart.empty? -%}
-      <div class="cart-page-empty glass-lite">
+      <div class="cart-page-empty glass-lite rd-green-tint">
         <{{ body_tag }} class="mut rd-t-{{ body_tag }} rd-text-block">{{ 'cart.empty' | t }}</{{ body_tag }}>
         <a class="btn btn-solid" href="{{ routes.root_url }}#planes">
           <span>{{ 'cart.continue' | t }}</span>
@@ -75,7 +75,7 @@
             {%- endfor -%}
           </div>
 
-          <aside class="cart-page-summary glass">
+          <aside class="cart-page-summary glass rd-green-tint">
             <div class="cart-sub">
               <span>{{ 'cart.subtotal' | t }}</span>
               <strong class="tnum">{{ cart.total_price | money }}</strong>

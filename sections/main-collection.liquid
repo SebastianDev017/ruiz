@@ -5,7 +5,7 @@
 -%}
 <section class="sec main-col color-{{ section.settings.color_scheme | default: 'scheme-1' }} rd-scheme" id="col-{{ section.id }}">
   <div class="wrap">
-    <div class="sec-head">
+    <div class="sec-head rd-green-tint">
       <{{ heading_tag }} class="rd-t-{{ heading_tag }}">{{ collection.title | escape }}</{{ heading_tag }}>
       {%- if collection.description != blank -%}
         <div class="lede col-desc rd-t-{{ body_tag }}">{{ collection.description }}</div>
