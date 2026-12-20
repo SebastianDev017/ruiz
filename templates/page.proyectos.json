@@ -98,18 +98,6 @@
             "image": "shopify://shop_images/vimly.png"
           }
         },
-        "proj_2": {
-          "type": "project",
-          "settings": {
-            "title": "NEO4IC",
-            "meta": "Shopify · Rediseño y CRO",
-            "category": "Shopify",
-            "tags": "Shopify, CRO",
-            "url": "neo4ic.com",
-            "asset_slug": "neo4ic",
-            "placement": "rail"
-          }
-        },
         "proj_3": {
           "type": "project",
           "settings": {
@@ -121,6 +109,18 @@
             "asset_slug": "dailymelt",
             "placement": "rail",
             "image": "shopify://shop_images/daily_melt.png"
+          }
+        },
+        "proj_2": {
+          "type": "project",
+          "settings": {
+            "title": "NEO4IC",
+            "meta": "Shopify · Rediseño y CRO",
+            "category": "Shopify",
+            "tags": "Shopify, CRO",
+            "url": "neo4ic.com",
+            "asset_slug": "neo4ic",
+            "placement": "rail"
           }
         },
         "proj_4": {
@@ -282,8 +282,8 @@
       },
       "block_order": [
         "proj_1",
-        "proj_2",
         "proj_3",
+        "proj_2",
         "proj_4",
         "proj_5",
         "proj_6",
