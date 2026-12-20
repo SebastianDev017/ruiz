@@ -326,7 +326,7 @@
       const activateStep = (idx) => {
         steps.forEach((s, i) => s.classList.toggle('is-active', i === idx));
         if (reel) reel.style.transform = `translateY(-${idx * 100}%)`;
-        if (barFill) barFill.style.width = `${((idx + 1) / steps.length) * 100}%`;
+        if (barFill) barFill.style.transform = `scaleX(${(idx + 1) / steps.length})`;
       };
 
       activateStep(0);

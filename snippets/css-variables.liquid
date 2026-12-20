@@ -44,16 +44,24 @@
   assign fs_span_m = settings.fs_span_mobile | default: 13
 
   assign ff_tags = 'h1,h2,h3,h4,h5,h6,p,span' | split: ','
+  assign used_font_roles = ''
+  for tag in ff_tags
+    assign ff_key_check = 'global_font_' | append: tag
+    assign ff_val_check = settings[ff_key_check]
+    if ff_val_check != blank
+      assign used_font_roles = used_font_roles | append: '|' | append: ff_val_check
+    endif
+  endfor
 -%}
 {% style %}
   @font-face {
     font-family: 'Syne';
-    src: url('{{ 'Syne-VariableFont_wght.ttf' | asset_url }}') format('truetype');
+    src: url('{{ 'Syne-VariableFont_wght.woff2' | asset_url }}') format('woff2');
     font-weight: 400 800;
     font-display: swap;
   }
 
-  {% if settings.heading_font != blank %}
+  {% if settings.heading_font != blank and used_font_roles contains 'heading' %}
     {{ settings.heading_font | font_face: font_display: 'swap' }}
   {% endif %}
 
@@ -65,11 +73,11 @@
     {{ body_font_600 | font_face: font_display: 'swap' }}
   {% endif %}
 
-  {% if settings.accent_font != blank and settings.accent_font != settings.body_font and settings.accent_font != settings.heading_font %}
+  {% if settings.accent_font != blank and used_font_roles contains 'accent' and settings.accent_font != settings.body_font and settings.accent_font != settings.heading_font %}
     {{ settings.accent_font | font_face: font_display: 'swap' }}
   {% endif %}
 
-  {% if settings.editorial_font != blank and settings.editorial_font != settings.body_font and settings.editorial_font != settings.heading_font and settings.editorial_font != settings.accent_font %}
+  {% if settings.editorial_font != blank and used_font_roles contains 'editorial' and settings.editorial_font != settings.body_font and settings.editorial_font != settings.heading_font and settings.editorial_font != settings.accent_font %}
     {{ settings.editorial_font | font_face: font_display: 'swap' }}
   {% endif %}
 
