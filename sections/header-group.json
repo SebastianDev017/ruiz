@@ -20,7 +20,7 @@
         "logo_text": "Ruiz Digital",
         "menu": "main-menu",
         "cta_label": "Pedir mi cotización",
-        "cta_url": "#cotizar",
+        "cta_url": "https://calendly.com/sebas-ruizdigital/30min",
         "show_cart": true,
         "body_tag": "p"
       }
