@@ -182,14 +182,14 @@
           "type": "question",
           "settings": {
             "question": "¿Cuánto cuesta una página web?",
-            "answer": "[AÑADE RANGO DE PRECIO]. Depende del número de páginas y de las funciones."
+            "answer": "Apartir de $150 dólares américanos. Depende del número de páginas y de las funciones."
           }
         },
         "q2": {
           "type": "question",
           "settings": {
             "question": "¿Cuánto tarda?",
-            "answer": "[AÑADE PLAZO]."
+            "answer": "En promedio suele demorar 1 semana hasta tener un primer prototipo el cual podrás revisar y realizar las correcciones que desees con tal de conseguir la web que desees."
           }
         }
       },
