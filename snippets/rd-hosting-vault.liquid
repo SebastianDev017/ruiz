@@ -109,30 +109,13 @@
 
         {%- if target_product.selling_plan_groups.size > 0 -%}
           <div class="vault-subs" data-pdp-subscriptions>
-            {%- unless target_product.requires_selling_plan -%}
-              <label
-                class="vault-mode-opt"
-                data-pdp-onetime-wrap
-                {% if current_variant.requires_selling_plan %}hidden{% endif %}
-              >
-                <input
-                  type="radio"
-                  name="purchase_option_mode"
-                  value="one_time"
-                  {% if active_allocation == nil and current_variant.requires_selling_plan == false %}checked{% endif %}
-                  {% if current_variant.requires_selling_plan %}disabled{% endif %}
-                >
-                <span>{{ 'product.one_time_purchase' | t }} · <strong class="tnum" data-pdp-onetime-price>{{ current_variant.price | money }}</strong></span>
-              </label>
-            {%- endunless -%}
-
             {%- for group in target_product.selling_plan_groups -%}
               <fieldset
                 class="vault-fs sub-group"
                 data-group-id="{{ group.id }}"
                 {% unless variant_group_ids contains group.id %}hidden{% endunless %}
               >
-                {%- if target_product.requires_selling_plan and target_product.selling_plan_groups.size == 1 -%}
+                {%- if target_product.selling_plan_groups.size == 1 -%}
                   <legend>{{ group.name | escape }}</legend>
                 {%- else -%}
                   <label class="vault-mode-opt">

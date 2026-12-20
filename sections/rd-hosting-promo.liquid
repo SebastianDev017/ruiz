@@ -43,7 +43,7 @@
   if has_product
     assign current_variant = target_product.selected_or_first_available_variant
     assign selected_selling_plan = target_product.selected_selling_plan
-    if selected_selling_plan == blank and current_variant.requires_selling_plan and current_variant.selling_plan_allocations.size > 0
+    if selected_selling_plan == blank and current_variant.selling_plan_allocations.size > 0
       assign selected_selling_plan = current_variant.selling_plan_allocations.first.selling_plan
     endif
 
@@ -56,7 +56,7 @@
         endif
       endfor
     endif
-    if active_allocation == nil and current_variant.requires_selling_plan and current_variant.selling_plan_allocations.size > 0
+    if active_allocation == nil and current_variant.selling_plan_allocations.size > 0
       assign active_allocation = current_variant.selling_plan_allocations.first
     endif
 
@@ -1854,40 +1854,28 @@
       const spRadio = form.querySelector('input[name="selling_plan_choice"]:checked');
 
       let alloc = null;
-      if (modeRadio && modeRadio.value === 'one_time' && !v.requiresSellingPlan) {
+      if (spRadio) {
+        const candidate = allocMap.get(spRadio.value) || null;
+        if (candidate && (!modeRadio || String(candidate.groupId) === modeRadio.value)) {
+          alloc = candidate;
+        }
+      }
+      if (!alloc && modeRadio) {
+        alloc = allocations.find((a) => String(a.groupId) === modeRadio.value) || null;
+      }
+      if (!alloc && allocations.length) {
+        alloc = allocations[0];
+      }
+
+      if (alloc) {
+        const nextSp = form.querySelector(`input[name="selling_plan_choice"][value="${alloc.sellingPlanId}"]`);
+        if (nextSp) nextSp.checked = true;
+        const nextGrp = form.querySelector(`input[name="purchase_option_mode"][value="${alloc.groupId}"]`);
+        if (nextGrp) nextGrp.checked = true;
+      } else {
         form.querySelectorAll('input[name="selling_plan_choice"]').forEach((spEl) => {
           spEl.checked = false;
         });
-        alloc = null;
-      } else {
-        if (spRadio) {
-          const candidate = allocMap.get(spRadio.value) || null;
-          if (candidate && (!modeRadio || modeRadio.value === 'one_time' || String(candidate.groupId) === modeRadio.value)) {
-            alloc = candidate;
-          }
-        }
-        if (!alloc) {
-          if (modeRadio && modeRadio.value !== 'one_time') {
-            alloc = allocations.find((a) => String(a.groupId) === modeRadio.value) || null;
-          }
-          if (!alloc && allocations.length && (v.requiresSellingPlan || (modeRadio && modeRadio.value !== 'one_time') || !oneTimeRadio)) {
-            alloc = allocations[0];
-          }
-        }
-
-        if (alloc) {
-          const nextSp = form.querySelector(`input[name="selling_plan_choice"][value="${alloc.sellingPlanId}"]`);
-          if (nextSp) nextSp.checked = true;
-          const nextGrp = form.querySelector(`input[name="purchase_option_mode"][value="${alloc.groupId}"]`);
-          if (nextGrp) nextGrp.checked = true;
-        } else {
-          form.querySelectorAll('input[name="selling_plan_choice"]').forEach((spEl) => {
-            spEl.checked = false;
-          });
-          if (oneTimeRadio && !v.requiresSellingPlan) {
-            oneTimeRadio.checked = true;
-          }
-        }
       }
 
       if (spInput) {
