@@ -98,6 +98,32 @@
             "image": "shopify://shop_images/vimly.png"
           }
         },
+        "proj_10": {
+          "type": "project",
+          "settings": {
+            "title": "AMH Growth",
+            "meta": "WordPress · Elementor",
+            "category": "WordPress",
+            "tags": "WordPress, Agencia",
+            "url": "amhgrowth.com",
+            "asset_slug": "amh",
+            "placement": "rail",
+            "image": "shopify://shop_images/amh_growth_elementor.png"
+          }
+        },
+        "proj_8": {
+          "type": "project",
+          "settings": {
+            "title": "Altea Educativa",
+            "meta": "WordPress · Elementor",
+            "category": "WordPress",
+            "tags": "WordPress, Educación",
+            "url": "alteaeducativa.com",
+            "asset_slug": "altea",
+            "placement": "rail",
+            "image": "shopify://shop_images/altea_educativa_elementor.png"
+          }
+        },
         "proj_3": {
           "type": "project",
           "settings": {
@@ -175,19 +201,6 @@
             "image": "shopify://shop_images/alicia_psicologia_elementor.png"
           }
         },
-        "proj_8": {
-          "type": "project",
-          "settings": {
-            "title": "Altea Educativa",
-            "meta": "WordPress · Elementor",
-            "category": "WordPress",
-            "tags": "WordPress, Educación",
-            "url": "alteaeducativa.com",
-            "asset_slug": "altea",
-            "placement": "rail",
-            "image": "shopify://shop_images/altea_educativa_elementor.png"
-          }
-        },
         "proj_9": {
           "type": "project",
           "settings": {
@@ -199,19 +212,6 @@
             "asset_slug": "efinanzia",
             "placement": "rail",
             "image": "shopify://shop_images/efinanzia.png"
-          }
-        },
-        "proj_10": {
-          "type": "project",
-          "settings": {
-            "title": "AMH Growth",
-            "meta": "WordPress · Elementor",
-            "category": "WordPress",
-            "tags": "WordPress, Agencia",
-            "url": "amhgrowth.com",
-            "asset_slug": "amh",
-            "placement": "rail",
-            "image": "shopify://shop_images/amh_growth_elementor.png"
           }
         },
         "proj_11": {
@@ -282,15 +282,15 @@
       },
       "block_order": [
         "proj_1",
+        "proj_10",
+        "proj_8",
         "proj_3",
         "proj_2",
         "proj_4",
         "proj_5",
         "proj_6",
         "proj_7",
-        "proj_8",
         "proj_9",
-        "proj_10",
         "proj_11",
         "proj_12",
         "proj_13",
