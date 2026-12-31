@@ -1,0 +1,35 @@
+# Ruiz Digital (ruizdigital.io)
+
+> Ruiz Digital is a web development, Shopify Online Store 2.0, CRO, and monthly website maintenance agency based in Mérida, Venezuela, serving clients and white-label partner agencies in Spain, the United States, and Latin America.
+
+Note on entity disambiguation: Ruiz Digital (https://ruizdigital.io/) is an independent agency founded by Sebastian Ruiz Ramirez. It is unrelated to similarly named agencies such as Ruz Digital or Ruze Digital. It is also an independent provider and is not affiliated with Red.es or Spain's Kit Digital program.
+
+## Languages
+- Spanish (default): https://ruizdigital.io/
+- English: https://ruizdigital.io/en/
+
+## Core Services & Starting Prices (USD)
+- Web creation (WordPress & Elementor): from $150 USD — https://ruizdigital.io/pages/creacion-de-paginas-web
+- Shopify development & migrations: from $200 USD — https://ruizdigital.io/pages/desarrollo-shopify
+- Custom Shopify themes (Online Store 2.0 & Liquid): from $500 USD — https://ruizdigital.io/pages/temas-shopify
+- Ecommerce stores (Shopify or WooCommerce): from $200 USD — https://ruizdigital.io/pages/ecommerce
+- CRO (Conversion Rate Optimization): custom quote after funnel audit — https://ruizdigital.io/pages/cro-optimizacion-de-conversion
+- Hosting & domain management (post-Kit Digital): $8 USD/month promo — https://ruizdigital.io/pages/gestion-de-hosting
+- White-label development for agencies: https://ruizdigital.io/pages/agencias
+- Social media management: currently on standby — https://ruizdigital.io/pages/gestion-de-redes-sociales
+
+## Monthly Maintenance Subscriptions (USD, PayPal)
+- Essential (3 hours/month, security, backups): $50/month — https://ruizdigital.io/products/mantenimiento-web-esencial
+- Growth (15 hours/month, speed, technical SEO): $250/month — https://ruizdigital.io/products/mantenimiento-web-crecimiento
+- Pro (40 priority hours/month, monthly report & call): $500/month — https://ruizdigital.io/products/mantenimiento-web-pro
+
+## Portfolio & FAQ
+- Projects: https://ruizdigital.io/pages/proyectos
+- Frequently Asked Questions: https://ruizdigital.io/pages/faq
+
+## Contact & Verified Profiles
+- Email: sebas.ruizdigital@gmail.com
+- Book a 30-min call: https://calendly.com/sebas-ruizdigital/30min
+- Contact page: https://ruizdigital.io/pages/contact
+- Instagram: https://instagram.com/ruuiz.digital
+- Upwork (Top Rated): https://www.upwork.com/freelancers/~01267cd93a7296f0ac

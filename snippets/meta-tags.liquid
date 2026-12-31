@@ -67,6 +67,7 @@
 <meta name="description" content="{{ clean_meta_desc | escape }}">
 
 <link rel="canonical" href="{{ canonical_url }}">
+<link rel="alternate" type="text/plain" title="LLMs.txt" href="{{ 'llms.txt' | asset_url }}">
 <meta property="og:site_name" content="{{ shop.name | escape }}">
 <meta property="og:url" content="{{ og_url }}">
 <meta property="og:title" content="{{ og_title | escape }}">
@@ -182,15 +183,119 @@
           {%- if agency_email != blank and agency_email contains '@' -%}
             "email": {{ agency_email | json }},
           {%- endif -%}
-          {%- if social_url != blank -%}
-            "sameAs": [{{ social_url | json }}],
-          {%- endif -%}
+          "sameAs": [
+            {%- if social_url != blank -%}{{ social_url | json }},{%- endif -%}
+            "https://www.upwork.com/freelancers/~01267cd93a7296f0ac"
+          ],
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            {%- if agency_email != blank and agency_email contains '@' -%}
+              "email": {{ agency_email | json }},
+            {%- endif -%}
+            "url": {{ settings.calendly_url | default: 'https://calendly.com/sebas-ruizdigital/30min' | json }},
+            "availableLanguage": ["es", "en"]
+          },
           "address": {
             "@type": "PostalAddress",
             "addressLocality": {{ schema_locality | json }},
             "addressCountry": {{ schema_country | json }}
           },
-          "areaServed": ["España", "Latinoamérica"],
+          "areaServed": ["España", "Estados Unidos", "Latinoamérica"],
+          "knowsAbout": [
+            "Shopify",
+            "Shopify Online Store 2.0",
+            "Liquid",
+            "WordPress",
+            "Elementor",
+            "WooCommerce",
+            "Conversion Rate Optimization (CRO)",
+            "Web Maintenance",
+            "Web Hosting Management",
+            "White-label Web Development"
+          ],
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Servicios y planes de Ruiz Digital",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "name": "Creación de páginas web",
+                "url": {{ shop.url | append: '/pages/creacion-de-paginas-web' | json }},
+                "priceCurrency": "USD",
+                "price": "150",
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "USD",
+                  "minPrice": 150
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Desarrollo Shopify",
+                "url": {{ shop.url | append: '/pages/desarrollo-shopify' | json }},
+                "priceCurrency": "USD",
+                "price": "200",
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "USD",
+                  "minPrice": 200
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Temas Shopify a medida",
+                "url": {{ shop.url | append: '/pages/temas-shopify' | json }},
+                "priceCurrency": "USD",
+                "price": "500",
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "USD",
+                  "minPrice": 500
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Tiendas Ecommerce",
+                "url": {{ shop.url | append: '/pages/ecommerce' | json }},
+                "priceCurrency": "USD",
+                "price": "200",
+                "priceSpecification": {
+                  "@type": "PriceSpecification",
+                  "priceCurrency": "USD",
+                  "minPrice": 200
+                }
+              },
+              {
+                "@type": "Offer",
+                "name": "Gestión de hosting y dominio (post Kit Digital)",
+                "url": {{ shop.url | append: '/pages/gestion-de-hosting' | json }},
+                "priceCurrency": "USD",
+                "price": "8"
+              },
+              {
+                "@type": "Offer",
+                "name": "Mantenimiento web - Esencial",
+                "url": {{ shop.url | append: '/products/mantenimiento-web-esencial' | json }},
+                "priceCurrency": "USD",
+                "price": "50"
+              },
+              {
+                "@type": "Offer",
+                "name": "Mantenimiento web - Crecimiento",
+                "url": {{ shop.url | append: '/products/mantenimiento-web-crecimiento' | json }},
+                "priceCurrency": "USD",
+                "price": "250"
+              },
+              {
+                "@type": "Offer",
+                "name": "Mantenimiento web - Pro",
+                "url": {{ shop.url | append: '/products/mantenimiento-web-pro' | json }},
+                "priceCurrency": "USD",
+                "price": "500"
+              }
+            ]
+          },
           "serviceType": [
             "Creación de páginas web",
             "Desarrollo Shopify",
