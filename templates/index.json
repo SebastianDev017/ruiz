@@ -528,7 +528,8 @@
             "category": "Mantenimiento",
             "tags": "Wordpress,Mantenimiento,Elementor",
             "url": "vimly.com",
-            "asset_slug": ""
+            "asset_slug": "",
+            "image": "shopify://shop_images/vimly.png"
           }
         },
         "proj_4": {
@@ -1092,6 +1093,7 @@
       "settings": {
         "color_scheme": "",
         "heading": "Preguntas frecuentes",
+        "emit_faq_schema": true,
         "heading_tag": "h2",
         "subheading_tag": "h3",
         "body_tag": "p"
